@@ -1,0 +1,8 @@
+{
+  "name": "enterprise/airline-flight-tracker-symfony-blade-v50",
+  "description": "Airline Reservation & Flight Telemetry - PHP / Symfony & Twig",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  }
+}
